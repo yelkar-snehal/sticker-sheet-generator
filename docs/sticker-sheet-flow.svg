@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Sticker Sheet Generator workflow</title>
+  <desc id="desc">Artwork and outline PNGs go into the input folder. The Python script uses Pillow and LANCZOS resizing to create matching art and outline sheets in the output folder.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#28323c"/>
+    </marker>
+    <style>
+      .bg { fill: #fbfaf7; }
+      .card { fill: #ffffff; stroke: #d9d4ca; stroke-width: 3; rx: 18; }
+      .folder { fill: #f7d77d; stroke: #b98218; stroke-width: 3; }
+      .paper { fill: #fefefe; stroke: #657080; stroke-width: 3; }
+      .art { fill: #7bb7c9; }
+      .outline { fill: none; stroke: #2f3844; stroke-width: 5; stroke-dasharray: 12 8; }
+      .accent { fill: #e96f5d; }
+      .green { fill: #7cbf8e; }
+      .ink { fill: #26313d; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #657080; font-family: Arial, Helvetica, sans-serif; }
+      .title { font-size: 34px; font-weight: 700; }
+      .label { font-size: 25px; font-weight: 700; }
+      .small { font-size: 19px; }
+      .tiny { font-size: 16px; }
+      .arrow { stroke: #28323c; stroke-width: 5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="520"/>
+  <text class="ink title" x="600" y="58" text-anchor="middle">Sticker Sheet Generator</text>
+  <text class="muted small" x="600" y="89" text-anchor="middle">Turn sticker art and cut outlines into matching print-ready sheets</text>
+
+  <rect class="card" x="55" y="135" width="280" height="265"/>
+  <path class="folder" d="M105 204h72l24 28h84v112H105z"/>
+  <rect class="folder" x="105" y="228" width="180" height="116" rx="10"/>
+  <circle class="art" cx="155" cy="280" r="28"/>
+  <rect class="accent" x="202" y="254" width="42" height="52" rx="9"/>
+  <circle class="outline" cx="155" cy="280" r="39"/>
+  <rect class="outline" x="192" y="244" width="62" height="72" rx="12"/>
+  <text class="ink label" x="195" y="438" text-anchor="middle">1. Add PNGs</text>
+  <text class="muted small" x="195" y="468" text-anchor="middle">art + matching outline</text>
+
+  <path class="arrow" d="M358 265 C402 265 422 265 463 265"/>
+
+  <rect class="card" x="485" y="135" width="230" height="265"/>
+  <rect class="paper" x="548" y="174" width="104" height="145" rx="8"/>
+  <circle class="green" cx="580" cy="218" r="20"/>
+  <circle class="green" cx="620" cy="218" r="20"/>
+  <circle class="green" cx="580" cy="260" r="20"/>
+  <circle class="green" cx="620" cy="260" r="20"/>
+  <text class="ink label" x="600" y="438" text-anchor="middle">2. Run Python</text>
+  <text class="muted small" x="600" y="468" text-anchor="middle">Pillow + LANCZOS resize</text>
+
+  <path class="arrow" d="M737 265 C781 265 801 265 842 265"/>
+
+  <rect class="card" x="865" y="135" width="280" height="265"/>
+  <rect class="paper" x="920" y="166" width="82" height="128" rx="7"/>
+  <rect class="paper" x="1008" y="190" width="82" height="128" rx="7"/>
+  <circle class="art" cx="946" cy="205" r="12"/>
+  <circle class="art" cx="976" cy="205" r="12"/>
+  <circle class="art" cx="946" cy="236" r="12"/>
+  <circle class="art" cx="976" cy="236" r="12"/>
+  <circle class="outline" cx="1034" cy="229" r="17"/>
+  <circle class="outline" cx="1064" cy="229" r="17"/>
+  <circle class="outline" cx="1034" cy="263" r="17"/>
+  <circle class="outline" cx="1064" cy="263" r="17"/>
+  <text class="ink label" x="1005" y="438" text-anchor="middle">3. Get Sheets</text>
+  <text class="muted small" x="1005" y="468" text-anchor="middle">art sheet + cut outline sheet</text>
+
+  <text class="muted tiny" x="600" y="505" text-anchor="middle">Default: A3, 300 DPI. Also supports A4, Letter, or any custom width and height in cm.</text>
+</svg>
